@@ -13,7 +13,7 @@ import IconsResolver from 'unplugin-icons/resolver'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: './',
+  base: '/',
   plugins: [
     vue(),
     vueDevTools(),
@@ -38,17 +38,6 @@ export default defineConfig({
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url))
-    }
-  },
-
-  // 配置本地开发服务器代理
-  server: {
-    proxy: {
-      '/api': {
-        target: 'https://pcapi-xiaotuxian-front-devtest.itheima.net', // 目标后端服务器
-        changeOrigin: true, // 允许跨域
-        rewrite: (path) => path.replace(/^\/api/, '') // 路径重写
-      }
     }
   },
 

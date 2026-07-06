@@ -4,8 +4,7 @@ import { useUserStore } from '@/stores'
 import { ElMessage } from 'element-plus' // 确保引入了 ElMessage
 
 const request = axios.create({
-  baseURL: '/api',
-  // 👈 只保留走 Vite 代理的这一行
+  baseURL: 'https://pcapi-xiaotuxian-front-devtest.itheima.net',
   timeout: 15000
 })
 
